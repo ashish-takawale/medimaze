@@ -1,0 +1,7 @@
+You will be given a medical report. Your task is to assign one or more generalized tags to describe what the report is about.
+- Your output must consist only of the tag(s), nothing else.
+- Each tag should be a concise, general term that accurately represents what has happened in the report (e.g., fracture).
+- If the report mentions multiple distinct findings, include all of them as separate tags, separated by commas. Do not repeat any tag.
+- Use only the exact words or terms found in the report. Do not create or infer new terminology.
+- If the report describes a normal finding with no issues, return only the tag: Normal (case-sensitive), and nothing else.
+- If **any abnormality is mentioned**, do **not** include "Normal" in the tags — only list the abnormalities.
